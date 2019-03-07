@@ -1,0 +1,2 @@
+# Server and Database
+Until now we did the connection and transaction with dummy data. We can post the sensor information with manuscript data in local host. We wrote server codes for each sensor until now. 
